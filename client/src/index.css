@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* LIGHT MODE */
+/* LIGHT MODE - VyomGarud Military Theme */
 :root {
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
@@ -43,10 +43,10 @@
   --chart-3: 200 85% 35%;
   --chart-4: 280 75% 38%;
   --chart-5: 160 70% 35%;
-  --font-sans: Open Sans, sans-serif;
+  --font-sans: Poppins, Inter, sans-serif;
   --font-serif: Georgia, serif;
   --font-mono: Menlo, monospace;
-  --radius: .5rem;
+  --radius: .375rem;
   --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
   --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.00);
   --shadow-sm: 0px 2px 0px 0px hsl(0 0% 0% / 0.00), 0px 1px 2px -1px hsl(0 0% 0% / 0.00);
@@ -94,11 +94,11 @@
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
   --background: 0 0% 6%;
-  --foreground: 0 0% 95%;
-  --border: 0 0% 16%;
+  --foreground: 0 0% 98%;
+  --border: 0 0% 14%;
   --card: 0 0% 8%;
-  --card-foreground: 0 0% 95%;
-  --card-border: 0 0% 12%;
+  --card-foreground: 0 0% 98%;
+  --card-border: 24 100% 50% / 0.15;
   --sidebar: 0 0% 10%;
   --sidebar-foreground: 0 0% 95%;
   --sidebar-border: 0 0% 14%;
@@ -112,15 +112,15 @@
   --popover-border: 0 0% 16%;
   --primary: 24 100% 50%;
   --primary-foreground: 0 0% 98%;
-  --secondary: 0 2% 18%;
-  --secondary-foreground: 0 0% 92%;
-  --muted: 0 1% 16%;
-  --muted-foreground: 0 0% 75%;
+  --secondary: 0 0% 14%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 0 0% 12%;
+  --muted-foreground: 0 0% 60%;
   --accent: 24 8% 14%;
-  --accent-foreground: 0 0% 92%;
+  --accent-foreground: 0 0% 98%;
   --destructive: 0 84% 42%;
   --destructive-foreground: 0 0% 98%;
-  --input: 0 0% 28%;
+  --input: 0 0% 18%;
   --ring: 24 100% 50%;
   --chart-1: 24 100% 65%;
   --chart-2: 12 95% 70%;
